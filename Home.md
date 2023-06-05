@@ -17,21 +17,7 @@ want to add a class,this compiler can make it ezer by just simply spisfing what 
 compiler will add the proprty to every class , u can do that by surrounding the proprty by ## and the you open a prackets and add the classes u want to 
 add then close the praket like this:
 `<div class="p-4 bg-green-500 inline-block h-6 w-12 #hover#(p-6 bg-green-600)">hover me!</div>`
-the compiler will convert it into ragular html like this:
+the compiler will convert it into ragular html like this:\n
 ` <div class="p-4 bg-green-500 inline-block h-6 w-12 hover:p-6 hover:bg-green-600">hover me!</div>`
 is this coool?! 
 .
-now lets mix the vars with proprtys and lets see what will it compiles to :`
-``<div class="``
-``hidden``
-``#root#(``
-``$color$='red';``
-``$margin$='2%';``
-``$button style$='bg-$color$-500 inline-block h-10 w-20 p-4 m-[$margin$]';``
-``$button on hover$='bg-$color$-600 p-6';``
-``$button on active$='bg-$color$-700' p-3;``
-``)"></div>``
-`<div class="$button style$ #hover#($button on hover$) #active#($button on active$)">button</div>`
-what it compiles to :
-``<div class="hidden "></div>``
-``<div class="bg-green-500 inline-block h-10 w-20 p-4 m-[2%] hover:bg-green-600 hover:p-6 active:bg-green-700 active:p-3 ">button</div>``
