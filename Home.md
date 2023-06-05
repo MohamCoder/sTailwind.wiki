@@ -22,16 +22,16 @@ the compiler will convert it into ragular html like this:
 is this coool?! 
 .
 now lets mix the vars with proprtys and lets see what will it compiles to :`
-`<div class="`
-`hidden`
-`#root#(`
-`$color$='red';`
-`$margin$='2%';`
-`$button style$='bg-$color$-500 inline-block h-10 w-20 p-4 m-[$margin$]';`
-`$button on hover$='bg-$color$-600 p-6';`
-`$button on active$='bg-$color$-700' p-3;`
-`)"></div>`
+``<div class="``
+``hidden``
+``#root#(``
+``$color$='red';``
+``$margin$='2%';``
+``$button style$='bg-$color$-500 inline-block h-10 w-20 p-4 m-[$margin$]';``
+``$button on hover$='bg-$color$-600 p-6';``
+``$button on active$='bg-$color$-700' p-3;``
+``)"></div>``
 `<div class="$button style$ #hover#($button on hover$) #active#($button on active$)">button</div>`
 what it compiles to :
-`<div class="hidden "></div>`
+``<div class="hidden "></div>``
 ``<div class="bg-green-500 inline-block h-10 w-20 p-4 m-[2%] hover:bg-green-600 hover:p-6 active:bg-green-700 active:p-3 ">button</div>``
